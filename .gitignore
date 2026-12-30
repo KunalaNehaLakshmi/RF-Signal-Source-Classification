@@ -1,0 +1,75 @@
+# Extracted dataset temporarily kept local pending contributor redistribution approval
+data/SDR_Source_Classification_Dataset.csv
+
+# Raw RF / IQ captures and audio sources (never commit large binary captures)
+*.dat
+*.raw
+*.iq
+*.cfile
+*.bin
+*.wav
+*.mp3
+*.flac
+
+# Archives and backups
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.bak
+*.old
+
+# Raw dataset folders
+dataset/
+dataset1/
+dataset2/
+Dataset_complete/
+raw_data/
+
+# Python environments and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.conda/
+*.egg-info/
+dist/
+build/
+
+# Jupyter and experiment artifacts
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.model
+
+# Local configuration overrides and secrets
+config/sdr_config.yaml
+.env
+.env.*
+*.key
+*.pem
+
+# Documents, slides, and third-party papers
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,42 @@
+# Example local SDR configuration for RF-Sense
+# Copy to config/sdr_config.yaml (gitignored) or export the corresponding
+# environment variables before running GNU Radio-generated Python scripts.
+#
+# WARNING: Do NOT transmit RF signals without verifying local spectrum
+# regulations, attenuation, and antenna/cabled testbed setup.
+
+rf:
+  # Recorded value in the recovered *_Corrected.grc flowgraphs.
+  # HARDWARE COMPATIBILITY NOTE:
+  #   - ADALM-Pluto tuning range: 325 MHz - 3.8 GHz (supports 2.4 GHz)
+  #   - Standard RTL-SDR Blog V3 (R820T2/R860) tuning range: ~24 MHz - 1.766 GHz
+  #     (cannot tune 2.4 GHz natively without an external downconverter).
+  # Update both TX and RX center frequencies together (e.g., to an authorized
+  # ISM band supported by your hardware) before attempting live capture.
+  center_freq_hz: 2400000000
+  tx_sample_rate_hz: 1000000
+  rx_sample_rate_hz: 2400000
+  rx_post_resample_rate_hz: 1000000
+
+devices:
+  # Environment variable: RFSENSE_PLUTO_URI
+  # Examples: "usb:1.x.5" (from `iio_info -s`) or "ip:192.168.2.1"
+  pluto_uri: "<PLUTO_IIO_URI>"
+  rtlsdr_args: ""
+
+paths:
+  # Environment variable: RFSENSE_AUDIO_INPUT
+  audio_input_wav: "path/to/input_audio.wav"
+  # Environment variables: RFSENSE_AUDIO_OUTPUT, RFSENSE_NOISE_OUTPUT, RFSENSE_RANDOM_OUTPUT
+  audio_output_dat: "path/to/output/audio_capture.dat"
+  noise_output_dat: "path/to/output/noise_capture.dat"
+  random_output_dat: "path/to/output/random_capture.dat"
+
+capture:
+  rx_gain_db: 30
+  rx_if_gain_db: 20
+  rx_bb_gain_db: 20
+  tx_gain_db: 0
+  # Note: Original *_TX_Corrected.grc computes attenuation1 = 10.0 - tx_gain.
+  # Keep tx_gain <= 10 dB so attenuation1 stays >= 0 dB on ADALM-Pluto.
+  pluto_base_attenuation_db: 10.0
