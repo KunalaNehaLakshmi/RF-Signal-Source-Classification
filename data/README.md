@@ -2,7 +2,7 @@
 
 > **Publication Status Notice:** `data/SDR_Source_Classification_Dataset.csv` is **kept local and temporarily excluded from Git staging** pending explicit redistribution approval from all contributors. The file itself contains no PII, private paths, or raw audio/RF recordings.
 
-This directory documents the sole extracted tabular feature dataset recovered from the RF-Sense project archive. Raw `complex64` RF captures (`.dat`), ZIP archives, audio source files, and redundant capture copies are intentionally excluded from this public repository.
+This directory documents the sole extracted tabular feature dataset recovered from the RF Signal Source Classification project archive. Raw `complex64` RF captures (`.dat`), ZIP archives, audio source files, and redundant capture copies are intentionally excluded from this public repository.
 
 ## 1. File Overview
 

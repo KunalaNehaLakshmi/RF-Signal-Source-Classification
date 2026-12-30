@@ -1,4 +1,4 @@
-# Example local SDR configuration for RF-Sense
+# Example local SDR configuration for RF Signal Source Classification using GNU Radio
 # Copy to config/sdr_config.yaml (gitignored) or export the corresponding
 # environment variables before running GNU Radio-generated Python scripts.
 #

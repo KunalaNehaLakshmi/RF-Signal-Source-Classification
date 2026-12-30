@@ -1,6 +1,6 @@
 # Hardware Compatibility & GNU Radio Flowgraph Audit Notes
 
-This document records the technical findings from inspecting the six canonical GNU Radio Companion (`grc_version: 3.10.12.0`) flowgraphs recovered for RF-Sense. No experimental DSP parameters or carrier frequencies were silently altered in the published flowgraphs.
+This document records the technical findings from inspecting the six canonical GNU Radio Companion (`grc_version: 3.10.12.0`) flowgraphs recovered for this RF Signal Source Classification project. No experimental DSP parameters or carrier frequencies were silently altered in the published flowgraphs.
 
 ---
 

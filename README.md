@@ -1,6 +1,6 @@
-# RF-Sense — RF Signal Source Classification with SDR & Machine Learning
+# RF Signal Source Classification using GNU Radio
 
-RF-Sense is an end-to-end software-defined radio (SDR) and machine learning pipeline designed to generate, capture, featurize, and classify real-world RF signal sources — **Audio** (16-QAM modulated WAV), **Random Digital Data** (16-QAM modulated uniform bytes), and **Gaussian Noise** — from complex I/Q baseband recordings.
+RF Signal Source Classification using GNU Radio is an end-to-end software-defined radio (SDR) and machine learning pipeline designed to generate, capture, featurize, and classify real-world RF signal sources — **Audio** (16-QAM modulated WAV), **Random Digital Data** (16-QAM modulated uniform bytes), and **Gaussian Noise** — from complex I/Q baseband recordings.
 
 This repository combines:
 1. **Recovered archival project artifacts:** six canonical GNU Radio 3.10.12 flowgraphs (TX/RX pairs for all three classes), their sanitized auto-generated Python scripts, the extracted `760 × 159` tabular feature dataset, and technical hardware/DSP audit notes.
@@ -36,7 +36,7 @@ This repository combines:
 
 ## Problem Statement
 
-Dense wireless environments contain heterogeneous signal sources ranging from modulated payloads to stochastic interference and thermal noise. Manually inspecting raw complex I/Q streams is slow and brittle under real hardware impairments (frequency offset, DC offset, gain drift, and multipath). RF-Sense investigates how low-cost SDR hardware paired with statistical, spectral, and time-frequency feature engineering and classical ML classifiers can automate 3-class RF source identification while enforcing **recording-level validation** to prevent data leakage.
+Dense wireless environments contain heterogeneous signal sources ranging from modulated payloads to stochastic interference and thermal noise. Manually inspecting raw complex I/Q streams is slow and brittle under real hardware impairments (frequency offset, DC offset, gain drift, and multipath). This project investigates how low-cost SDR hardware paired with statistical, spectral, and time-frequency feature engineering and classical ML classifiers can automate 3-class RF source identification while enforcing **recording-level validation** to prevent data leakage.
 
 ---
 
@@ -205,7 +205,7 @@ The table below preserves the **historical accuracies reported in the original p
 ## Repository Structure
 
 ```text
-RF-Sense/
+RF-Signal-Source-Classification/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
